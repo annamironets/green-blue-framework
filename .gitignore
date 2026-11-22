@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Source GIS files, local metadata, and generated results stay out of public Git.
+/data/
+/docs/sovetsky-data-review.md
+/.vscode/
+
+# Local environment variables and credentials.
+.env
+.env.*
+!.env.example

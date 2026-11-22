@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Открытый код модели водно-зелёного каркаса.">
+  <title>Водно-зелёный каркас</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: #23332f;
+      background: #f3f6f2;
+    }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; }
+    main {
+      width: min(680px, calc(100% - 40px));
+      padding: 34px;
+      border: 1px solid #dfe8df;
+      border-radius: 14px;
+      background: #fff;
+      box-shadow: 0 12px 40px #19372912;
+    }
+    h1 { margin-top: 0; font-size: clamp(24px, 5vw, 34px); }
+    p { line-height: 1.65; }
+    .status {
+      margin: 24px 0;
+      padding: 16px;
+      border-left: 4px solid #d5a333;
+      background: #fff9e9;
+    }
+    a { color: #176844; font-weight: 650; }
+    footer { margin-top: 28px; color: #68766f; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Водно-зелёный каркас</h1>
+    <p>Открытый программный проект для воспроизводимого пространственного анализа и сценарной оценки пешеходной доступности в Советском городском поселении.</p>
+    <div class="status">
+      <strong>Интерактивная карта пока не опубликована.</strong>
+      <p>Исходные и производные GIS-слои исключены из этого репозитория: права и происхождение части данных ещё проверяются. Публичная карта появится после подтверждения условий распространения.</p>
+    </div>
+    <p>Код анализа, инструкция по запуску и описание ограничений доступны в <a id="repository-link" href="#">репозитории проекта</a>. Карта и расчёты могут быть воспроизведены локально с использованием подготовленных данных.</p>
+    <footer>Пешеходная доступность — сценарная оценка по сохранённому графу, а не подтверждение права прохода. Результаты не являются инженерными рекомендациями.</footer>
+  </main>
+  <script>
+    const owner = location.hostname.replace(/\.github\.io$/, "");
+    const repository = location.pathname.split("/").filter(Boolean)[0];
+    if (owner && repository) {
+      const link = document.getElementById("repository-link");
+      link.href = `https://github.com/${owner}/${repository}`;
+    }
+  </script>
+</body>
+</html>

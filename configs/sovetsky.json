@@ -1,0 +1,7 @@
+{
+  "territory_name": "Советское городское поселение",
+  "data_dir": "data/sovetsky/raw",
+  "output_dir": "data/sovetsky/processed/green_blue_results",
+  "thresholds_min": [5, 10, 15],
+  "snap_speed_m_per_min": 80
+}

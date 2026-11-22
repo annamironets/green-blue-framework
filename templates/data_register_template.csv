@@ -1,0 +1,2 @@
+asset,role,name,purpose,provider,owner,acquired_at,data_as_of,method,license,permitted_use,confidentiality,notes
+example.gpkg#layer_name,land_cover,Example land cover,Describe analytical use,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,Replace this example row or copy it into data/<territory>/data_register.csv
