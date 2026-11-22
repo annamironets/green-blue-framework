@@ -1,2 +1,2 @@
-asset,role,name,purpose,provider,owner,acquired_at,data_as_of,method,license,permitted_use,confidentiality,notes
-example.gpkg#layer_name,land_cover,Example land cover,Describe analytical use,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,Replace this example row or copy it into data/<territory>/data_register.csv
+asset,role,name,purpose,provider,owner,source_reference,source_url,acquired_at,data_as_of,method,processing,derived_from,license,permitted_use,attribution,evidence,publication_status,confidentiality,notes
+example.gpkg#layer_name,land_cover,Example land cover,Describe analytical use,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,not checked,unknown,"Replace this example row or copy it into data/<territory>/data_register.csv; use explicit unknown values rather than guessing."
