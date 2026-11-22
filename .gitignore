@@ -5,6 +5,9 @@ __pycache__/
 .pytest_cache/
 .coverage
 htmlcov/
+*.egg-info/
+build/
+dist/
 
 # Source GIS files, local metadata, and generated results stay out of public Git.
 /data/
