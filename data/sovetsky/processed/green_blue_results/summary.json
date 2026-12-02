@@ -1,0 +1,130 @@
+{
+  "study_area": {
+    "name": "Советское городское поселение",
+    "boundary_source": "C:\\Users\\User\\ai-course\\green-blue-framework\\data\\sovetsky\\raw\\boundary.geojson",
+    "crs": "EPSG:32636",
+    "area_km2": 385.8597388780061,
+    "population_reference_from_boundary": 9672.0,
+    "building_population_estimate_in_boundary": 9619.0,
+    "population_estimate_difference": -53.0
+  },
+  "areas": {
+    "forest_fund_union_km2": 242.37233610798384,
+    "recreation_zone_union_km2": 248.2882943213678,
+    "forest_recreation_overlap_km2": 234.2681312477187,
+    "water_body_union_km2": 48.19683305592054,
+    "green_union_km2": 256.3924991818221,
+    "green_blue_union_km2": 303.1507261013195,
+    "waterway_length_km": 69.83136341798934
+  },
+  "walking_network": {
+    "source_crs": "EPSG:32635",
+    "target_crs": "EPSG:32636",
+    "directionality": "undirected; fastest time_min used for parallel node pairs",
+    "nodes": 2476,
+    "edges": 2954,
+    "components": 1,
+    "nodes_within_study_area": 2141
+  },
+  "parameters": {
+    "access_thresholds_min": [
+      5.0,
+      10.0,
+      15.0
+    ],
+    "building_to_network_snap_speed_m_per_min": 80,
+    "network_edge_weight": "time_min",
+    "network_directionality": "Undirected walking graph; fastest time_min used for parallel edges.",
+    "primary_access_target": "functional_zone == 'recreation'"
+  },
+  "data_quality": {
+    "repaired_invalid_geometry_feature_counts": {
+      "boundary": 0,
+      "forest_fund": 2,
+      "functional_zones": 2,
+      "water": 0,
+      "buildings_prepared": 0
+    },
+    "buildings_without_usable_geometry": 2,
+    "population_without_usable_geometry": 24.0,
+    "population_excluded_outside_boundary": 62.0,
+    "water_points_excluded_from_framework": 5
+  },
+  "accessibility": [
+    {
+      "target_layer": "functional_recreation",
+      "threshold_min": 5.0,
+      "population_total": 9619.0,
+      "population_located": 9595.0,
+      "population_unlocated": 24.0,
+      "population_reached": 6298.0,
+      "population_share_percent": 65.47458155733445,
+      "buildings_reached": 1291
+    },
+    {
+      "target_layer": "functional_recreation",
+      "threshold_min": 10.0,
+      "population_total": 9619.0,
+      "population_located": 9595.0,
+      "population_unlocated": 24.0,
+      "population_reached": 8661.0,
+      "population_share_percent": 90.04054475517206,
+      "buildings_reached": 2267
+    },
+    {
+      "target_layer": "functional_recreation",
+      "threshold_min": 15.0,
+      "population_total": 9619.0,
+      "population_located": 9595.0,
+      "population_unlocated": 24.0,
+      "population_reached": 9103.0,
+      "population_share_percent": 94.63561700800498,
+      "buildings_reached": 2681
+    },
+    {
+      "target_layer": "forest_fund_reference",
+      "threshold_min": 5.0,
+      "population_total": 9619.0,
+      "population_located": 9595.0,
+      "population_unlocated": 24.0,
+      "population_reached": 1015.0,
+      "population_share_percent": 10.552032435804136,
+      "buildings_reached": 711
+    },
+    {
+      "target_layer": "forest_fund_reference",
+      "threshold_min": 10.0,
+      "population_total": 9619.0,
+      "population_located": 9595.0,
+      "population_unlocated": 24.0,
+      "population_reached": 7032.0,
+      "population_share_percent": 73.10531240253665,
+      "buildings_reached": 1700
+    },
+    {
+      "target_layer": "forest_fund_reference",
+      "threshold_min": 15.0,
+      "population_total": 9619.0,
+      "population_located": 9595.0,
+      "population_unlocated": 24.0,
+      "population_reached": 8600.0,
+      "population_share_percent": 89.40638319991683,
+      "buildings_reached": 2433
+    }
+  ],
+  "interpretation": {
+    "recreation_zone_access": "Network travel time to nodes inside the mapped recreation functional zones; this is not confirmation of public entrances or legal access.",
+    "forest_fund_access": "Comparison to the forest-fund layer only; public access and actual vegetation were not independently verified.",
+    "thresholds": "5/10/15-minute values are sensitivity scenarios, not planning standards.",
+    "runoff": "Not calculated: the available layers do not provide verified land cover, soil infiltration, rainfall event, or drainage capacity.",
+    "new_corridors": "Not generated: land-cover suitability, ownership, and engineering constraints are not yet available for defensible siting."
+  },
+  "inputs": [
+    "boundary.geojson",
+    "forest_fund.geojson",
+    "functional_zones.geojson",
+    "water.geojson",
+    "buildings_prepared.geojson",
+    "sovetsky_walk.graphml"
+  ]
+}

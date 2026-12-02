@@ -1,0 +1,7 @@
+﻿target_layer,threshold_min,population_total,population_located,population_unlocated,population_reached,population_share_percent,buildings_reached
+functional_recreation,5.0,9619.0,9595.0,24.0,6298.0,65.47458155733445,1291
+functional_recreation,10.0,9619.0,9595.0,24.0,8661.0,90.04054475517206,2267
+functional_recreation,15.0,9619.0,9595.0,24.0,9103.0,94.63561700800498,2681
+forest_fund_reference,5.0,9619.0,9595.0,24.0,1015.0,10.552032435804136,711
+forest_fund_reference,10.0,9619.0,9595.0,24.0,7032.0,73.10531240253665,1700
+forest_fund_reference,15.0,9619.0,9595.0,24.0,8600.0,89.40638319991683,2433
