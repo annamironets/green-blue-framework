@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "site/**"
+      - "data/sovetsky/processed/green_blue_results/interactive_map.html"
       - "README.md"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
@@ -29,6 +30,10 @@ jobs:
         uses: actions/checkout@v4
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+      - name: Add interactive dashboard
+        run: |
+          mkdir -p site/dashboard
+          cp data/sovetsky/processed/green_blue_results/interactive_map.html site/dashboard/index.html
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:
